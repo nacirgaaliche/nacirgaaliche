@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <a href="mailto:nacirgaaliche@gmail.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=620&height=50&lines=Hi+%F0%9F%91%8B+I'm+Nassir+Gaaliche;Final-year+Software+Engineering+Student+%F0%9F%8E%93;Web+Developer+%7C+Angular+%26+Laravel+%F0%9F%9A%80;E-commerce+Builder+%F0%9F%9B%92;Looking+for+an+internship+%F0%9F%8E%AF" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=620&height=50&lines=Hi+%F0%9F%91%8B+I'm+Nassir+Gaaliche;Final-year+Software+Engineering+Student+%F0%9F%8E%93;Web+Developer+%7C+Angular+%26+Laravel+%F0%9F%9A%80;Intern+at+Madina+Group+%F0%9F%8F%A8;E-commerce+Builder+%F0%9F%9B%92;Looking+for+an+internship+%F0%9F%8E%AF" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -97,13 +97,14 @@ Led the **entire project** from design to production launch.
 <td width="33%" valign="top">
 
 ### 🏨 Towel Deposit App
-**Hotel resort**
+**Madina Group – Société La Paix, Hammamet**
 `17 July – 16 August 2026`
 
-Designed and built an application to **manage towel deposits** for a hotel resort.
+Designed and built a **towel deposit management system** for the hotel chain, during my internship.
 
-- 🧺 Deposit tracking
-- ⚙️ Built for real hotel operations
+- 🧺 Towel deposit tracking
+- 🏨 Built for the hotel chain's real operations
+- ⚙️ Delivered during my internship
 
 </td>
 <td width="33%" valign="top">
@@ -139,9 +140,20 @@ timeline
 <!-- ===================== EXPERIENCE ===================== -->
 ## 💼 Professional Experience
 
+### 🌟 Internship — Madina Group, Société La Paix (Hammamet)
+`17 July – 16 August 2026`
+
+- 🏨 Completed an internship at **Madina Group – Société La Paix** in **Hammamet**
+- 🧺 **Built a towel deposit application** for the hotel chain
+- 💻 Delivered a real-world solution used in hotel operations
+
+<br/>
+
+### 🏊 Lifeguard Experience
+
 ```mermaid
 gantt
-    title Lifeguard Experience – Mahdia Hotels
+    title Professional Timeline
     dateFormat  YYYY-MM
     axisFormat  %b %Y
     section 2023
@@ -150,6 +162,8 @@ gantt
     Hotel Mahdia Palace  :2024-07, 2024-10
     section 2025
     Hotel El Mehdi       :2025-06, 2025-10
+    section 2026
+    Internship Madina Group :crit, 2026-07, 2026-08
 ```
 
 | 🏊 Role | 🏨 Hotel | 📅 Period |
